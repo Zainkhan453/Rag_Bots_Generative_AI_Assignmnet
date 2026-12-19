@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+viva_render/
+umt_page-*.png
+build_assignment.py
+finalize_assignment.py
+create_viva_guide.py
+RAG_Assignment_Viva_Guide.docx

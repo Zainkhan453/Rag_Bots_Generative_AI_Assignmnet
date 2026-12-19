@@ -1,0 +1,304 @@
+{
+  "pages": {
+    "weekly-super-max": {
+      "url": "https://jazz.com.pk/prepaid/weekly-super-max",
+      "accessed_on": "2026-12-19",
+      "blocks": [
+        {
+          "tag": "h1",
+          "text": "Weekly Super Max"
+        },
+        {
+          "tag": "p",
+          "text": "Now Enjoy the fastest 4G speeds with the biggest data incentive yet!"
+        },
+        {
+          "tag": "h4",
+          "text": "Terms & Conditions"
+        },
+        {
+          "tag": "li",
+          "text": "Upon dialing *506#, customer will be subscribed to Weekly Super Max Offer for exactly 7 calendar days."
+        },
+        {
+          "tag": "li",
+          "text": "This bundle is non-recursive and customers will have to dial *506# again to avail the bundle more than once."
+        },
+        {
+          "tag": "li",
+          "text": "All Jazz & Other network minutes/SMS/Data will be posted at the time of subscription and will expire at 23:59 hours of the 7th calendar day."
+        },
+        {
+          "tag": "li",
+          "text": "Jazz & other network minutes and SMS will be usable 24 hours a day (no time limit)."
+        },
+        {
+          "tag": "li",
+          "text": "Data incentive can be consumed in 2G/3G/4G networks areas."
+        },
+        {
+          "tag": "li",
+          "text": "Actual internet speed will depend on multiple factors like sim, device, web pages accessed, time of day, number of simultaneous users, distance from 2G/3G/4G site etc."
+        },
+        {
+          "tag": "li",
+          "text": "Overage of Rs. 2.25/MB (Incl. Tax) applies in case incentives are exhausted during the validity."
+        },
+        {
+          "tag": "li",
+          "text": "Call Setup charges are not applicable for this bundle."
+        },
+        {
+          "tag": "li",
+          "text": "If you are not subscribed to any bundle base rate will be charged i.e. Rs. 5/MB. Charging pulse will be 512 KB."
+        },
+        {
+          "tag": "li",
+          "text": "Multiple Subscriptions of the offer are allowed."
+        },
+        {
+          "tag": "li",
+          "text": "This offer is not available for customers in AJK/GB."
+        }
+      ]
+    },
+    "jazz-share": {
+      "url": "https://jazz.com.pk/prepaid/jazz-share",
+      "accessed_on": "2026-12-19",
+      "blocks": [
+        {
+          "tag": "h1",
+          "text": "Jazz Share"
+        },
+        {
+          "tag": "p",
+          "text": "Jazz Share is a convenient and flexible service that allows users to share any balance amount ranging from Rs. 15 to Rs. 500. This service helps you stay connected with your friends and family."
+        },
+        {
+          "tag": "h4",
+          "text": "OTHER INFORMATION"
+        },
+        {
+          "tag": "li",
+          "text": "When you use Jazz Share, you will be asked to confirm the message you receive. The transaction will be completed once the confirmation message is received."
+        },
+        {
+          "tag": "li",
+          "text": "For each transaction, Rs. 8.60 (Incl. Tax) will be charged for balance sharing by Prepaid subscribers."
+        },
+        {
+          "tag": "li",
+          "text": "Jazz will not be responsible for any misuse of this service."
+        },
+        {
+          "tag": "h4",
+          "text": "JAZZ SHARE REQUEST"
+        },
+        {
+          "tag": "li",
+          "text": "Service: All Prepaid customers can now request balance from Party-B (friends, family, and acquaintances) at any time and receive the balance free of cost."
+        },
+        {
+          "tag": "li",
+          "text": "Usage: Dial *107# and a USSD menu will appear prompting the customer to enter Party-B MSISDN."
+        },
+        {
+          "tag": "li",
+          "text": "Service Charges: This service is free of cost. The deduction will be made from Party-B (the sender of the Jazz Share balance)."
+        },
+        {
+          "tag": "h4",
+          "text": "TERMS & CONDITIONS"
+        },
+        {
+          "tag": "li",
+          "text": "Party-A & Party-B need to be Prepaid customers."
+        },
+        {
+          "tag": "li",
+          "text": "Both Party-A and Party-B should be eligible under the relevant service classes and must not be Dongle or Data SIMs users."
+        },
+        {
+          "tag": "li",
+          "text": "Party-B can receive requests of Jazz share only 5 times in a day."
+        }
+      ]
+    },
+    "make-your-own-bundle": {
+      "url": "https://jazz.com.pk/prepaid/make-your-own-bundle/",
+      "accessed_on": "2026-12-19",
+      "blocks": [
+        {
+          "tag": "h1",
+          "text": "Make Your Own Bundle"
+        },
+        {
+          "tag": "p",
+          "text": "With our industry-first – Jazz Your Offer, customers now have the freedom and convenience to make their own bundles. By simply dialing *303#, customers can now select their preferred validity & incentives and truly create their personalized bundles ."
+        },
+        {
+          "tag": "h4",
+          "text": "Product Specific Terms & Conditions"
+        },
+        {
+          "tag": "li",
+          "text": "Upon dialing *303#, customer will select the desired validity (1,7 & 30 days) along with quota for each type of incentive i.e Jazz minutes, Other network minutes, MBs & SMS Jazz minutes can only be used on Jazz."
+        },
+        {
+          "tag": "li",
+          "text": "Cumulative price of the bundle will be displayed to the customer after all incentive selections have been made."
+        },
+        {
+          "tag": "li",
+          "text": "The respective incentives will be posted in the subscriber’s account and balance will be deducted accordingly."
+        },
+        {
+          "tag": "li",
+          "text": "The created bundles are non-recursive and customers will have to dial *303# again to avail the bundle more than once."
+        },
+        {
+          "tag": "li",
+          "text": "Incentives from multiple subscriptions of the same validity under Jazz Make Your Own Offer will not be added. Incentive quota from only the most recent subscription will be applicable. Remaining incentive from previous subscription will not be carried forward."
+        },
+        {
+          "tag": "li",
+          "text": "With multiple subscriptions resulting in different validities, preference will be given first to daily, then weekly, and lastly monthly validity for incentive consumption."
+        },
+        {
+          "tag": "li",
+          "text": "Customer can check the remaining incentive by dialing a string for the respective validity i.e. *303*1# for daily validity, *303*7# for weekly validity and *303*30# for monthly validity."
+        },
+        {
+          "tag": "li",
+          "text": "All minutes will be posted at the time of subscription and will expire at 23:59 hours of the last calendar day of the selected validity."
+        },
+        {
+          "tag": "li",
+          "text": "Call set up fee is applicable."
+        },
+        {
+          "tag": "li",
+          "text": "Internet offers can be subscribed and consumed in 2G/3G/4G networks areas."
+        },
+        {
+          "tag": "li",
+          "text": "Overage of Rs. 2.25/MB applies for all mobile internet bundles."
+        },
+        {
+          "tag": "li",
+          "text": "Actual internet speed will depend on multiple factors like SIM, device, web pages accessed, time of day, number of simultaneous users, and distance from the 2G/3G/4G site etc."
+        },
+        {
+          "tag": "li",
+          "text": "If you are not subscribed to any bundle base rate will be charged i.e. Rs. 5/MB. Charging pulse will be 512 KB."
+        },
+        {
+          "tag": "li",
+          "text": "Call Setup fee of PKR 0.15 is applicable on every Voice offer."
+        }
+      ]
+    }
+  },
+  "chunks": {
+    "fixed": [
+      {
+        "chunk_id": "weekly-super-max-fixed-001",
+        "text": "Weekly Super Max Now Enjoy the fastest 4G speeds with the biggest data incentive yet! Terms & Conditions Upon dialing *506#, customer will be subscribed to Weekly Super Max Offer for exactly 7 calendar days. This bundle is non-recursive and customers will have to dial *506# again to avail the bundle more than once. All Jazz & Other network minutes/SMS/Data will be posted at the time of subscription and will expire at 23:59 hours of the 7th calendar day. Jazz & other network minutes and SMS will be usable 24 hours a day (no time limit). Data incentive can be consumed in 2G/3G/4G networks areas. Actual internet speed will depend on multiple factors like sim, device, web pages accessed, time of day, number of simultaneous users, distance from 2G/3G/4G site etc. Overage of Rs. 2.25/MB (Incl. Tax) applies in case incentives are exhausted during the validity. Call Setup charges are not applicable for this bundle. If you are not subscribed to any bundle base rate will be charged i.e. Rs. 5/MB. Charging pulse will be 512 KB. Multiple Subscriptions of",
+        "url": "https://jazz.com.pk/prepaid/weekly-super-max",
+        "accessed_on": "2026-12-19"
+      },
+      {
+        "chunk_id": "weekly-super-max-fixed-002",
+        "text": "not applicable for this bundle. If you are not subscribed to any bundle base rate will be charged i.e. Rs. 5/MB. Charging pulse will be 512 KB. Multiple Subscriptions of the offer are allowed. This offer is not available for customers in AJK/GB.",
+        "url": "https://jazz.com.pk/prepaid/weekly-super-max",
+        "accessed_on": "2026-12-19"
+      },
+      {
+        "chunk_id": "jazz-share-fixed-001",
+        "text": "Jazz Share Jazz Share is a convenient and flexible service that allows users to share any balance amount ranging from Rs. 15 to Rs. 500. This service helps you stay connected with your friends and family. OTHER INFORMATION When you use Jazz Share, you will be asked to confirm the message you receive. The transaction will be completed once the confirmation message is received. For each transaction, Rs. 8.60 (Incl. Tax) will be charged for balance sharing by Prepaid subscribers. Jazz will not be responsible for any misuse of this service. JAZZ SHARE REQUEST Service: All Prepaid customers can now request balance from Party-B (friends, family, and acquaintances) at any time and receive the balance free of cost. Usage: Dial *107# and a USSD menu will appear prompting the customer to enter Party-B MSISDN. Service Charges: This service is free of cost. The deduction will be made from Party-B (the sender of the Jazz Share balance). TERMS & CONDITIONS Party-A & Party-B need to be Prepaid customers. Both Party-A and Party-B should be eligible under the relevant service classes and",
+        "url": "https://jazz.com.pk/prepaid/jazz-share",
+        "accessed_on": "2026-12-19"
+      },
+      {
+        "chunk_id": "jazz-share-fixed-002",
+        "text": "sender of the Jazz Share balance). TERMS & CONDITIONS Party-A & Party-B need to be Prepaid customers. Both Party-A and Party-B should be eligible under the relevant service classes and must not be Dongle or Data SIMs users. Party-B can receive requests of Jazz share only 5 times in a day.",
+        "url": "https://jazz.com.pk/prepaid/jazz-share",
+        "accessed_on": "2026-12-19"
+      },
+      {
+        "chunk_id": "make-your-own-bundle-fixed-001",
+        "text": "Make Your Own Bundle With our industry-first – Jazz Your Offer, customers now have the freedom and convenience to make their own bundles. By simply dialing *303#, customers can now select their preferred validity & incentives and truly create their personalized bundles . Product Specific Terms & Conditions Upon dialing *303#, customer will select the desired validity (1,7 & 30 days) along with quota for each type of incentive i.e Jazz minutes, Other network minutes, MBs & SMS Jazz minutes can only be used on Jazz. Cumulative price of the bundle will be displayed to the customer after all incentive selections have been made. The respective incentives will be posted in the subscriber’s account and balance will be deducted accordingly. The created bundles are non-recursive and customers will have to dial *303# again to avail the bundle more than once. Incentives from multiple subscriptions of the same validity under Jazz Make Your Own Offer will not be added. Incentive quota from only the most recent subscription will be applicable. Remaining incentive from previous subscription will not be carried forward. With",
+        "url": "https://jazz.com.pk/prepaid/make-your-own-bundle/",
+        "accessed_on": "2026-12-19"
+      },
+      {
+        "chunk_id": "make-your-own-bundle-fixed-002",
+        "text": "Make Your Own Offer will not be added. Incentive quota from only the most recent subscription will be applicable. Remaining incentive from previous subscription will not be carried forward. With multiple subscriptions resulting in different validities, preference will be given first to daily, then weekly, and lastly monthly validity for incentive consumption. Customer can check the remaining incentive by dialing a string for the respective validity i.e. *303*1# for daily validity, *303*7# for weekly validity and *303*30# for monthly validity. All minutes will be posted at the time of subscription and will expire at 23:59 hours of the last calendar day of the selected validity. Call set up fee is applicable. Internet offers can be subscribed and consumed in 2G/3G/4G networks areas. Overage of Rs. 2.25/MB applies for all mobile internet bundles. Actual internet speed will depend on multiple factors like SIM, device, web pages accessed, time of day, number of simultaneous users, and distance from the 2G/3G/4G site etc. If you are not subscribed to any bundle base rate will be charged i.e. Rs. 5/MB. Charging pulse will be",
+        "url": "https://jazz.com.pk/prepaid/make-your-own-bundle/",
+        "accessed_on": "2026-12-19"
+      },
+      {
+        "chunk_id": "make-your-own-bundle-fixed-003",
+        "text": "of simultaneous users, and distance from the 2G/3G/4G site etc. If you are not subscribed to any bundle base rate will be charged i.e. Rs. 5/MB. Charging pulse will be 512 KB. Call Setup fee of PKR 0.15 is applicable on every Voice offer.",
+        "url": "https://jazz.com.pk/prepaid/make-your-own-bundle/",
+        "accessed_on": "2026-12-19"
+      }
+    ],
+    "heading": [
+      {
+        "chunk_id": "weekly-super-max-heading-001",
+        "text": "Weekly Super Max Now Enjoy the fastest 4G speeds with the biggest data incentive yet!",
+        "url": "https://jazz.com.pk/prepaid/weekly-super-max",
+        "accessed_on": "2026-12-19"
+      },
+      {
+        "chunk_id": "weekly-super-max-heading-002",
+        "text": "Terms & Conditions Upon dialing *506#, customer will be subscribed to Weekly Super Max Offer for exactly 7 calendar days. This bundle is non-recursive and customers will have to dial *506# again to avail the bundle more than once. All Jazz & Other network minutes/SMS/Data will be posted at the time of subscription and will expire at 23:59 hours of the 7th calendar day. Jazz & other network minutes and SMS will be usable 24 hours a day (no time limit). Data incentive can be consumed in 2G/3G/4G networks areas. Actual internet speed will depend on multiple factors like sim, device, web pages accessed, time of day, number of simultaneous users, distance from 2G/3G/4G site etc. Overage of Rs. 2.25/MB (Incl. Tax) applies in case incentives are exhausted during the validity. Call Setup charges are not applicable for this bundle. If you are not subscribed to any bundle base rate will be charged i.e. Rs. 5/MB. Charging pulse will be 512 KB. Multiple Subscriptions of the offer are allowed. This offer is not available for customers in AJK/GB.",
+        "url": "https://jazz.com.pk/prepaid/weekly-super-max",
+        "accessed_on": "2026-12-19"
+      },
+      {
+        "chunk_id": "jazz-share-heading-001",
+        "text": "Jazz Share Jazz Share is a convenient and flexible service that allows users to share any balance amount ranging from Rs. 15 to Rs. 500. This service helps you stay connected with your friends and family.",
+        "url": "https://jazz.com.pk/prepaid/jazz-share",
+        "accessed_on": "2026-12-19"
+      },
+      {
+        "chunk_id": "jazz-share-heading-002",
+        "text": "OTHER INFORMATION When you use Jazz Share, you will be asked to confirm the message you receive. The transaction will be completed once the confirmation message is received. For each transaction, Rs. 8.60 (Incl. Tax) will be charged for balance sharing by Prepaid subscribers. Jazz will not be responsible for any misuse of this service.",
+        "url": "https://jazz.com.pk/prepaid/jazz-share",
+        "accessed_on": "2026-12-19"
+      },
+      {
+        "chunk_id": "jazz-share-heading-003",
+        "text": "JAZZ SHARE REQUEST Service: All Prepaid customers can now request balance from Party-B (friends, family, and acquaintances) at any time and receive the balance free of cost. Usage: Dial *107# and a USSD menu will appear prompting the customer to enter Party-B MSISDN. Service Charges: This service is free of cost. The deduction will be made from Party-B (the sender of the Jazz Share balance).",
+        "url": "https://jazz.com.pk/prepaid/jazz-share",
+        "accessed_on": "2026-12-19"
+      },
+      {
+        "chunk_id": "jazz-share-heading-004",
+        "text": "TERMS & CONDITIONS Party-A & Party-B need to be Prepaid customers. Both Party-A and Party-B should be eligible under the relevant service classes and must not be Dongle or Data SIMs users. Party-B can receive requests of Jazz share only 5 times in a day.",
+        "url": "https://jazz.com.pk/prepaid/jazz-share",
+        "accessed_on": "2026-12-19"
+      },
+      {
+        "chunk_id": "make-your-own-bundle-heading-001",
+        "text": "Make Your Own Bundle With our industry-first – Jazz Your Offer, customers now have the freedom and convenience to make their own bundles. By simply dialing *303#, customers can now select their preferred validity & incentives and truly create their personalized bundles .",
+        "url": "https://jazz.com.pk/prepaid/make-your-own-bundle/",
+        "accessed_on": "2026-12-19"
+      },
+      {
+        "chunk_id": "make-your-own-bundle-heading-002",
+        "text": "Product Specific Terms & Conditions Upon dialing *303#, customer will select the desired validity (1,7 & 30 days) along with quota for each type of incentive i.e Jazz minutes, Other network minutes, MBs & SMS Jazz minutes can only be used on Jazz. Cumulative price of the bundle will be displayed to the customer after all incentive selections have been made. The respective incentives will be posted in the subscriber’s account and balance will be deducted accordingly. The created bundles are non-recursive and customers will have to dial *303# again to avail the bundle more than once. Incentives from multiple subscriptions of the same validity under Jazz Make Your Own Offer will not be added. Incentive quota from only the most recent subscription will be applicable. Remaining incentive from previous subscription will not be carried forward. With multiple subscriptions resulting in different validities, preference will be given first to daily, then weekly, and lastly monthly validity for incentive consumption. Customer can check the remaining incentive by dialing a string for the respective validity i.e. *303*1# for daily validity, *303*7# for",
+        "url": "https://jazz.com.pk/prepaid/make-your-own-bundle/",
+        "accessed_on": "2026-12-19"
+      },
+      {
+        "chunk_id": "make-your-own-bundle-heading-003",
+        "text": "then weekly, and lastly monthly validity for incentive consumption. Customer can check the remaining incentive by dialing a string for the respective validity i.e. *303*1# for daily validity, *303*7# for weekly validity and *303*30# for monthly validity. All minutes will be posted at the time of subscription and will expire at 23:59 hours of the last calendar day of the selected validity. Call set up fee is applicable. Internet offers can be subscribed and consumed in 2G/3G/4G networks areas. Overage of Rs. 2.25/MB applies for all mobile internet bundles. Actual internet speed will depend on multiple factors like SIM, device, web pages accessed, time of day, number of simultaneous users, and distance from the 2G/3G/4G site etc. If you are not subscribed to any bundle base rate will be charged i.e. Rs. 5/MB. Charging pulse will be 512 KB. Call Setup fee of PKR 0.15 is applicable on every Voice offer.",
+        "url": "https://jazz.com.pk/prepaid/make-your-own-bundle/",
+        "accessed_on": "2026-12-19"
+      }
+    ]
+  }
+}

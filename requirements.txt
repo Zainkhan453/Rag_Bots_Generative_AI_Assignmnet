@@ -1,0 +1,10 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.7.1+cpu; sys_platform == 'linux'
+torch>=2.6,<3; sys_platform != 'linux'
+streamlit>=1.45,<2
+chromadb>=1.0,<2
+qdrant-client>=1.12,<2
+fastembed>=0.6,<1
+pypdf>=5,<7
+transformers>=4.52,<5
+sentencepiece>=0.2,<1
