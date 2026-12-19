@@ -1,4 +1,9 @@
-"""Interactive, source-grounded demonstration for the RAG assignment."""
+"""Interactive, source-grounded demonstration for Generative AI Assignment 1.
+
+Author: Zain Khan
+Student ID: F2023266844
+Section: V4
+"""
 
 import streamlit as st
 

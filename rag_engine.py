@@ -1,4 +1,9 @@
-"""Runtime implementation of the two evaluated RAG workflows."""
+"""Runtime implementation of the two evaluated RAG workflows.
+
+Author: Zain Khan
+Student ID: F2023266844
+Section: V4
+"""
 
 import hashlib
 import json
