@@ -4,6 +4,10 @@ Generative AI Lab assignment demonstrating retrieval-augmented generation agains
 
 ## Interactive demo
 
+**[Open the live RAG application](https://jazz-umt-rag-lab.streamlit.app/)**
+
+The public Streamlit deployment was checked with the Jazz duration question, all three handbook questions, both unsupported questions, and all four retrieval configurations. The four retrieval configurations each returned Hit@3 = 3/3. The handbook answers had the expected PDF page citations.
+
 Run `app.py` with Streamlit. Choose a knowledge base, enter a question or select an example, and inspect the answer, source citation and retrieved passages. The **Retrieval experiment** tab reruns the four Jazz comparisons in Chroma and Qdrant.
 
 ## Run locally
